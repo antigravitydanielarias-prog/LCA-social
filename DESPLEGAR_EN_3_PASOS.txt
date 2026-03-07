@@ -1,0 +1,77 @@
+DESPLEGAR EN STREAMLIT CLOUD - 3 PASOS
+======================================
+
+PASO 1: CLONAR TU REPOSITORIO
+============================
+
+Abre CMD y ejecuta:
+
+  git clone https://github.com/antigravitydanielarias-prog/LCA-social.git
+  cd LCA-social
+
+
+PASO 2: COPIAR LOS ARCHIVOS
+==========================
+
+Copia estos archivos al repositorio clonado:
+
+  - streamlit_app.py
+  - .streamlit/config.toml (crear carpeta .streamlit primero)
+  - requirements.txt
+  - .gitignore
+
+
+PASO 3: SUBIR A GITHUB Y DESPLEGAR
+=================================
+
+OPCION A: Automatico con script batch
+-------------------------------------
+1. Doble clic en: PUSH_GITHUB.bat
+2. Ingresa un mensaje (ej: "Add Streamlit Cloud files")
+3. Presiona Enter
+
+
+OPCION B: Manual en CMD
+----------------------
+git add streamlit_app.py
+git add .streamlit/config.toml
+git add requirements.txt
+git add .gitignore
+git commit -m "Add Streamlit Cloud configuration"
+git push origin main
+
+
+PASO 4: ACTIVAR EN STREAMLIT CLOUD
+==================================
+
+1. Ve a: https://share.streamlit.io/
+2. Haz clic en "Create app"
+3. Completa:
+   - GitHub account: antigravitydanielarias-prog
+   - Repository: LCA-social
+   - Branch: main
+   - Main file path: streamlit_app.py
+4. Haz clic en "Deploy"
+5. Espera 2-3 minutos
+
+LISTO! Tu app estara en una URL como:
+https://lca-social-[random].streamlit.app/
+
+
+NOTAS IMPORTANTES:
+==================
+
+1. El archivo DEBE llamarse streamlit_app.py
+2. Streamlit Cloud es GRATIS para proyectos publicos
+3. Cada push a GitHub redespliega la app automaticamente
+4. La app se ejecuta 24/7 (gratuitamente con límites)
+
+
+PROBLEMAS:
+==========
+
+Si ves error "No matching file" en Streamlit Cloud:
+1. Verifica que el archivo esta en la raiz del repo
+2. Verifica el nombre: streamlit_app.py (exacto)
+3. Hace un nuevo push a GitHub
+4. Intenta redeploy en Streamlit Cloud
