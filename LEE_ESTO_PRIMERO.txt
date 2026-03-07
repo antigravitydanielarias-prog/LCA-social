@@ -1,0 +1,22 @@
+SOLUCION INMEDIATA:
+
+El script anterior tenia caracteres especiales que Windows no entiende.
+
+AHORA USA ESTE:
+
+1. Haz doble clic en: INICIAR_LIMPIO.bat
+
+2. Espera a que aparezca "Welcome to Streamlit"
+
+3. Presiona Enter para dejar el email en blanco
+
+4. Abre tu navegador en: http://localhost:8501
+
+LISTO! La aplicacion debe funcionar.
+
+---
+
+Archivos que necesitas:
+- INICIAR_LIMPIO.bat  (ESTE ES EL BUENO)
+- slca_timeline_app.py
+- requirements.txt

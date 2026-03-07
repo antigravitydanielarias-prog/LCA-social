@@ -1,0 +1,87 @@
+========================================
+S-LCA TIMELINE - COMO EJECUTAR
+========================================
+
+OPCION 1: La mas facil (RECOMENDADO)
+====================================
+
+1. Abre CMD (Windows + R, escribe "cmd", presiona Enter)
+
+2. Ve a la carpeta donde estan los archivos:
+   cd C:\ruta\a\tu\carpeta
+
+3. Ejecuta:
+   python -m streamlit run slca_timeline_app.py
+
+4. Se abrira en tu navegador automaticamente!
+
+   Si no se abre, ve a: http://localhost:8501
+
+
+OPCION 2: Doble clic en archivo
+===============================
+
+Haz doble clic en: RUN_APP.py
+
+(Requiere que Python este asociado a .py)
+
+
+OPCION 3: Script batch limpio
+============================
+
+Haz doble clic en: INICIAR_LIMPIO.bat
+
+(Sin emojis ni caracteres especiales, totalmente compatible)
+
+
+REQUISITOS PREVIOS:
+==================
+
+- Python 3.8 o superior instalado
+- Streamlit debe estar instalado
+
+Si te falta Streamlit, ejecuta en CMD:
+   pip install streamlit pandas numpy matplotlib seaborn plotly scikit-learn openpyxl
+
+
+¿QUE ERES VES EN LA TERMINAL?
+==============================
+
+Cuando funciona, veras algo como:
+
+   Welcome to Streamlit!
+
+   You can now view your Streamlit app in your browser.
+
+   Local URL: http://localhost:8501
+
+LISTO! Abre esa direccion en tu navegador.
+
+
+PROBLEMAS COMUNES:
+==================
+
+1. "python no se reconoce"
+   -> Python no esta en PATH
+   -> Reinstala Python marcando "Add to PATH"
+
+2. "streamlit no se reconoce"
+   -> Streamlit no esta instalado
+   -> pip install streamlit
+
+3. "ModuleNotFoundError"
+   -> Faltan librerias
+   -> pip install -r requirements.txt
+
+4. Puerto 8501 en uso
+   -> Otro Streamlit esta corriendo
+   -> Cierra otras ventanas o usa: streamlit run app.py --server.port=8502
+
+
+CONSEJOS:
+========
+
+- La primera ejecucion tarda mas (descarga paquetes)
+- Si pide email, presiona Enter para dejar en blanco
+- Mantén la terminal abierta mientras usas la app
+- Para cerrar: presiona Ctrl+C en la terminal

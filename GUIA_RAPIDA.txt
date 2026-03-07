@@ -1,0 +1,72 @@
+# 🚀 GUÍA RÁPIDA S-LCA TIMELINE
+
+## Lo que salió mal
+
+```
+❌ Ejecutaste: python slca_timeline_app.py
+✓ Debería ser: streamlit run slca_timeline_app.py
+```
+
+**Razón:** Streamlit necesita su propio comando para funcionar correctamente. Si ejecutas con `python` directo, las funciones de sesión no funcionan.
+
+---
+
+## SOLUCIÓN RÁPIDA (Windows)
+
+### Opción 1: Script automático (RECOMENDADO)
+1. Haz **doble clic** en `RUN.bat`
+2. Listo! Se abrirá en tu navegador
+
+### Opción 2: Manual en CMD
+```cmd
+streamlit run slca_timeline_app.py
+```
+
+---
+
+## Si hay error "comando no encontido"
+
+```cmd
+pip install streamlit
+```
+
+---
+
+## Archivos que necesitas
+
+```
+📁 slca_timeline/
+├── slca_timeline_app.py      ← App principal (YA ACTUALIZADO)
+├── requirements.txt           ← Dependencias
+├── RUN.bat                   ← ⭐ Haz doble clic aquí
+├── DIAGNOSTICO.bat           ← Verifica instalación
+├── README.md                 ← Documentación
+└── INSTALACION_WINDOWS.md    ← Guía detallada
+```
+
+---
+
+## Warnings que puedes ignorar
+
+```
+⚠️ Thread 'MainThread': missing ScriptRunContext
+```
+Esto es NORMAL cuando Streamlit inicia. No es error.
+
+---
+
+## Ahora sí...
+
+1. **Haz doble clic** en `RUN.bat`
+2. Espera 3-5 segundos
+3. Se abrirá automáticamente en tu navegador
+4. ¡Disfruta! 🎉
+
+---
+
+**Si algo no funciona:**
+1. Ejecuta `DIAGNOSTICO.bat` para verificar dependencias
+2. Instala: `pip install -r requirements.txt`
+3. Intenta de nuevo
+
+¡Éxito! 🌱
