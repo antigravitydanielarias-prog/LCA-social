@@ -1,0 +1,38 @@
+# ==========================================================================
+# Binarios pesados y material de referencia — NO van al repositorio
+# ==========================================================================
+*.pdf
+*.zip
+SDG-indicator-metadata/
+
+# Copias / carpetas de trabajo descomprimidas (la versión canónica es LCA_SOCIAL_2.1/)
+MODELO_2_0_COMPLETO/
+files_2/
+files_3/
+files_indicaciones/
+files_indicaciones_*/
+
+# ==========================================================================
+# Python
+# ==========================================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ==========================================================================
+# Streamlit / temporales de Office
+# ==========================================================================
+.streamlit/secrets.toml
+~$*.xlsx
+~$*.docx
+
+# ==========================================================================
+# Salidas generadas en tiempo de ejecución
+# ==========================================================================
+LCA_SOCIAL_2.1/outputs/*
+!LCA_SOCIAL_2.1/outputs/.gitkeep
